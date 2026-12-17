@@ -5,50 +5,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>O Assassino — Política de Privacidade</title>
 <style>
-:root { --bg:#0b0912; --fg:#ece8f5; --dim:#a79fbd; --accent:#a8ff1f; --card:#15121f; }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
-h1 { font-size:2rem; margin:0 0 4px; }
-h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
-.meta { color:var(--dim); margin:0 0 24px; }
-.card { background:var(--card); border-radius:12px; padding:16px 20px; }
-a { color:var(--accent); }
-hr { border:0; border-top:1px solid #2a2438; margin:40px 0 16px; }
-.en { color:var(--dim); font-size:.95rem; }
+  :root { --bg:#0b0912; --fg:#ece8f5; --dim:#a79fbd; --accent:#a8ff1f; --card:#15121f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:32px 0 8px; color:var(--accent); }
+  p, li { color:var(--fg); }
+  .meta { color:var(--dim); margin:0 0 24px; }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid #2a2438; margin:40px 0 16px; }
+  .en { color:var(--dim); font-size:.95rem; }
 </style>
 </head>
 <body>
 <main>
-<h1>Política de Privacidade — O Assassino</h1>
-<p class="meta">Desenvolvedor: Solariuz Studio · Vigência: 27 de novembro de 2026</p>
-<div class="card">
-<p><strong>Resumo:</strong> o O Assassino não coleta, não envia e não vende dados pessoais. Tudo o que o jogo guarda (apelido, estatísticas e aparência do personagem) fica apenas no seu aparelho.</p>
-</div>
-<h2>1. Dados que ficam no seu aparelho</h2>
-<p>Para funcionar, o jogo salva localmente, no armazenamento interno do app:</p>
-<ul>
-<li>o apelido (nick) que você digita;</li>
-<li>estatísticas de partidas (partidas jogadas, vitórias, colocações e sequências);</li>
-<li>moedas do jogo (dinheiro, caveiras e troféus) e a aparência escolhida para o personagem.</li>
-</ul>
-<p>Esses dados não saem do aparelho e não são enviados para nós nem para terceiros. Eles são apagados quando você desinstala o app ou limpa os dados dele nas configurações do Android.</p>
-<h2>2. Dados que não coletamos</h2>
-<p>O jogo não pede nome real, e-mail, telefone, localização, contatos, fotos, microfone ou câmera. Não há anúncios, ferramentas de análise (analytics) nem rastreamento.</p>
-<h2>3. Permissões</h2>
-<p>O app usa apenas a permissão de <strong>vibração</strong>, para dar retorno tátil durante a partida. O jogo atual funciona sem internet.</p>
-<h2>4. Partidas contra outras pessoas</h2>
-<p>Nesta versão, os outros participantes da partida são jogadores controlados pelo próprio jogo, no seu aparelho. Se no futuro adicionarmos partidas online, esta política será atualizada <em>antes</em> da mudança, explicando quais dados serão necessários (por exemplo, o apelido) e com quem serão compartilhados.</p>
-<h2>5. Crianças</h2>
-<p>O jogo é destinado a maiores de 13 anos e não coleta dados de nenhum usuário, inclusive de crianças.</p>
-<h2>6. Alterações</h2>
-<p>Podemos atualizar esta política. A data de vigência no topo indica a versão mais recente.</p>
-<h2>7. Contato</h2>
-<p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:solariuzstudio@gmail.com">solariuzstudio@gmail.com</a></p>
-<hr>
-<div class="en">
-<p><strong>Privacy Policy (English summary)</strong> — <em>O Assassino</em> by Solariuz Studio does not collect, transmit or sell any personal data. The nickname, match statistics, in-game currency and character appearance are stored only on your device and are deleted when you uninstall the app. No ads, analytics or tracking are used. The only permission requested is vibration. The game is intended for users aged 13+. Contact: <a href="mailto:solariuzstudio@gmail.com">solariuzstudio@gmail.com</a>. Effective date: November 27, 2026.</p>
-</div>
+  <h1>Política de Privacidade — O Assassino</h1>
+  <p class="meta">Desenvolvedor: Solariuz Studio · Vigência: 17 de dezembro de 2026</p>
+
+  <div class="card">
+    <p><strong>Resumo:</strong> o O Assassino é jogado online. Para isso, guardamos no Firebase (Google) só o
+    necessário para a sua conta e as partidas: um identificador da conta, o apelido, a aparência do personagem,
+    estatísticas, moedas e itens do jogo. Não vendemos dados, não mostramos anúncios e não usamos rastreamento.</p>
+  </div>
+
+  <h2>1. Conta</h2>
+  <p>Você pode entrar de dois jeitos:</p>
+  <ul>
+    <li><strong>Com a conta Google:</strong> o Google nos informa um identificador da conta e o seu e-mail, usados só
+    para fazer o login e recuperar o seu progresso em outro aparelho. O e-mail não aparece para outros jogadores.</li>
+    <li><strong>Sem conta (convidado):</strong> o jogo cria um identificador anônimo, guardado no aparelho.</li>
+  </ul>
+
+  <h2>2. Dados que guardamos</h2>
+  <ul>
+    <li>o apelido (nick) que você escolhe, que é único e aparece para os outros jogadores e nos rankings;</li>
+    <li>a aparência do personagem e os itens equipados (por exemplo, chapéus e cores de nome);</li>
+    <li>estatísticas (partidas, vitórias, vezes em que foi encontrado, sequências), moedas e itens do jogo;</li>
+    <li>durante uma partida online: o esconderijo escolhido, o aviso de "pronto" e os emotes enviados (oi, tchau,
+    rindo). Esses dados da sala são temporários e apagados depois da partida;</li>
+    <li>denúncias que você fizer sobre o apelido ou o comportamento de outro jogador.</li>
+  </ul>
+  <p>Configurações (idioma, som, gráficos) ficam só no seu aparelho.</p>
+
+  <h2>3. Com quem os dados são compartilhados</h2>
+  <p>Os dados ficam no <strong>Firebase</strong>, serviço do Google usado para login, banco de dados e partidas online
+  (<a href="https://firebase.google.com/support/privacy">privacidade do Firebase</a>). Os outros jogadores veem apenas o
+  seu apelido, a aparência do personagem, o rank e as estatísticas públicas do perfil. Não vendemos nem
+  compartilhamos dados com anunciantes. Toda a comunicação é criptografada (HTTPS).</p>
+
+  <h2>4. O que não coletamos</h2>
+  <p>O jogo não pede nome real, telefone, localização, contatos, fotos, microfone ou câmera. Não há anúncios,
+  ferramentas de análise (analytics) nem rastreamento.</p>
+
+  <h2>5. Permissões</h2>
+  <p>O app usa a permissão de <strong>internet</strong>, para as partidas online e a conta, e a de
+  <strong>vibração</strong>, para dar retorno tátil durante a partida.</p>
+
+  <h2>6. Como apagar seus dados</h2>
+  <p>No jogo, abra <strong>Configurações → Excluir conta</strong>: o apelido, o perfil, as moedas, os itens e a conta são
+  apagados do servidor na hora. Se não conseguir abrir o jogo, envie um e-mail para
+  <a href="mailto:solariuzstudio@gmail.com">solariuzstudio@gmail.com</a> com o seu apelido, pedindo a exclusão; ela é
+  feita em até 30 dias.</p>
+
+  <h2>7. Crianças</h2>
+  <p>O jogo é destinado a maiores de 13 anos e não é direcionado a crianças.</p>
+
+  <h2>8. Alterações</h2>
+  <p>Podemos atualizar esta política. A data de vigência no topo indica a versão mais recente.</p>
+
+  <h2>9. Contato</h2>
+  <p>Dúvidas ou pedidos sobre privacidade: <a href="mailto:solariuzstudio@gmail.com">solariuzstudio@gmail.com</a></p>
+
+  <hr>
+  <p class="en"><strong>Privacy Policy (English summary)</strong> — O Assassino by Solariuz Studio is played online.
+  We store in Firebase (Google) only what your account and matches need: an account identifier (and, if you sign in
+  with Google, your e-mail, never shown to other players), your nickname, character look, items, in-game currency
+  and statistics. Match rooms (hiding spot, ready status, emotes) are temporary. Other players only see your nickname,
+  look, rank and public stats. No ads, analytics, tracking or data sales. Delete your account in Settings → Delete
+  account, or e-mail solariuzstudio@gmail.com. Permissions: internet and vibration. For users aged 13+.
+  Effective date: December 17, 2026.</p>
 </main>
 </body>
 </html>
